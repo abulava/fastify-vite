@@ -170,7 +170,7 @@ export function findCommonPath(paths: string[]): string {
   return commonSegments.join(sep)
 }
 
-function makeAllPathsRelative(
+export function makeAllPathsRelative(
   applicationRootDirectory: string,
   resolvedViteConfigToWrite: SerializableViteConfig,
 ): SerializableViteConfig {
